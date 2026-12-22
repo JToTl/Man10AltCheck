@@ -1,23 +1,17 @@
-name: Man10Score
-version: 1.0
-softdepend:
-  - Man10CommonLibs
-main: red.man10.man10score.Man10Score
-api-version: 1.17
+name: Man10AltCheck
+version: '${version}'
+main: red.man10.man10altcheck.Man10AltCheck
+api-version: '1.21.8'
+description: Search existing connection history for accounts sharing an IP.
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:2.2.0
+  - com.mysql:mysql-connector-j:8.4.0
 commands:
-  score:
-    default: op
-  mscore:
-    default: op
-  thank:
-    default: op
-  fuck:
-    default: op
-  scorelog:
-    default: op
-  scoreranking:
-    default: op
-  uinfo:
-    default: op
-  namecolor:
+  altcheck:
+    description: 同じIPの接続履歴があるアカウントを検索します
+    usage: /altcheck <プレイヤー名またはUUID>
+    permission: man10altcheck.admin
+permissions:
+  man10altcheck.admin:
+    description: サブアカウント候補を検索できます
     default: op

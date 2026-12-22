@@ -1,15 +1,7 @@
+# Man10Scoreと同じ接続先を指定してください。既存のテーブルを参照するだけです。
 mysql:
   host: localhost
   db: man10_system
   user: root
   pass: pass
   port: 3306
-colorData:
-  - '黄緑;§a;LIME_DYE;1000;10' #example
-
-bold:
-  score: 1000
-  ticket: 1
-italic:
-  score: 1000
-  ticket: 1
